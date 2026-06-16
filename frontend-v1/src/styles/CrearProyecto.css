@@ -1,0 +1,223 @@
+/* Ultra-Premium Minimalist Welcome (Monocromatico / Elegante) */
+.scrum-welcome-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  background: radial-gradient(circle at 50% 0%, #f8fafc 0%, #ffffff 60%);
+  margin: 0;
+  padding: 60px 20px;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--sans);
+}
+
+.welcome-content {
+  max-width: 800px;
+  width: 100%;
+  z-index: 10;
+}
+
+.welcome-header {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.welcome-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  letter-spacing: 0.5px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.welcome-title {
+  font-size: 52px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -1.5px;
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+
+.welcome-subtitle {
+  font-size: 18px;
+  color: #64748b;
+  font-weight: 500;
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Action Cards */
+.botones-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 580px;
+  margin: 0 auto 56px;
+}
+
+.btn-welcome-action {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #0f172a;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.btn-welcome-action::after {
+  content: "→";
+  position: absolute;
+  right: 24px;
+  font-size: 20px;
+  color: #cbd5e1;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.btn-welcome-action:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.btn-welcome-action:hover::after {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.action-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* Elegant Icon Colors */
+.action-icon-create {
+  background: #f0fdf4;
+  color: #16a34a;
+  border-color: #dcfce7;
+}
+
+.action-icon-join {
+  background: #eff6ff;
+  color: #2563eb;
+  border-color: #dbeafe;
+}
+
+.action-icon-profile {
+  background: #faf5ff;
+  color: #9333ea;
+  border-color: #f3e8ff;
+}
+
+.btn-welcome-action:hover .action-icon-wrapper {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.btn-welcome-action:hover:nth-child(1)::after { color: #16a34a; }
+.btn-welcome-action:hover:nth-child(2)::after { color: #2563eb; }
+.btn-welcome-action:hover:nth-child(3)::after { color: #9333ea; }
+
+.btn-icon-large {
+  width: 24px;
+  height: 24px;
+  stroke-width: 2;
+}
+
+.action-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.btn-welcome-text {
+  font-weight: 700;
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.btn-welcome-desc {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Beneficios sutiles en linea */
+.beneficios-section {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  padding-top: 40px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.beneficio-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.beneficio-icon {
+  display: flex;
+}
+
+.beneficio-icon.green { color: #16a34a; }
+.beneficio-icon.blue { color: #2563eb; }
+.beneficio-icon.purple { color: #9333ea; }
+
+.beneficio-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.beneficio-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .welcome-title {
+    font-size: 36px;
+  }
+
+  .btn-welcome-action {
+    padding: 16px;
+  }
+
+  .btn-welcome-action::after {
+    display: none;
+  }
+
+  .beneficios-section {
+    gap: 24px;
+  }
+}

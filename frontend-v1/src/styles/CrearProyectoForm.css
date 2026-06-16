@@ -1,0 +1,248 @@
+/* Diseño con Profundidad y Verde Corporativo para Crear Proyecto */
+.scrum-form-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  background-color: #fafafa;
+  padding: 60px 20px;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--sans);
+}
+
+.form-content {
+  max-width: 700px;
+  width: 100%;
+  z-index: 10;
+}
+
+.form-card {
+  background: #ffffff !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(0,0,0,0.05) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08), 0 5px 15px rgba(0, 0, 0, 0.03) !important;
+  width: 100%;
+  padding: 40px;
+  margin: 0 auto;
+}
+
+.welcome-title {
+  font-size: 34px;
+  font-weight: 800;
+  color: #1a3a3a;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.welcome-subtitle {
+  font-size: 15px;
+  color: #64748b;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+/* Form inputs */
+.form-proyectos {
+  text-align: left;
+}
+
+.form-proyectos .form-label {
+  font-weight: 700;
+  font-size: 13px;
+  color: #1a3a3a;
+  margin-bottom: 8px;
+}
+
+.form-proyectos .form-control,
+.form-proyectos .form-select {
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+  padding: 12px 16px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s ease;
+}
+
+.form-proyectos .form-control:focus,
+.form-proyectos .form-select:focus {
+  background: #ffffff;
+  border-color: #39a900;
+  box-shadow: 0 0 0 4px rgba(57, 169, 0, 0.15), inset 0 2px 4px rgba(0, 0, 0, 0.02) !important;
+  outline: none;
+}
+
+.form-proyectos small {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 6px;
+  display: block;
+}
+
+/* Button con degradado y profundidad */
+.btn-siguiente {
+  background: linear-gradient(135deg, #39a900 0%, #2e8f00 100%) !important;
+  border: none !important;
+  color: #ffffff !important;
+  border-radius: 12px !important;
+  font-weight: 700;
+  padding: 14px 24px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-top: 16px;
+  box-shadow: 0 6px 16px rgba(57, 169, 0, 0.3) !important;
+}
+
+.btn-siguiente:hover:not(:disabled) {
+  background: linear-gradient(135deg, #3bb300 0%, #298000 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(57, 169, 0, 0.4) !important;
+}
+
+.btn-siguiente:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none !important;
+}
+
+@media (max-width: 768px) {
+  .scrum-form-container {
+    padding: 20px 12px;
+  }
+  .welcome-title {
+    font-size: 24px;
+  }
+  .form-card {
+    padding: 24px 16px;
+  }
+  .form-content {
+    max-width: 100%;
+  }
+  .custom-dropdown-menu {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .scrum-form-container {
+    padding: 16px 8px;
+  }
+  .btn-siguiente {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+}
+
+/* Custom Dropdown Styles */
+.custom-dropdown-container {
+  position: relative;
+  width: 100%;
+}
+
+.custom-dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 0 16px; 
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+  cursor: text;
+  transition: all 0.3s ease;
+  height: 48px;
+  position: relative;
+}
+
+.dropdown-input {
+  border: none !important;
+  outline: none !important;
+  width: 100%;
+  height: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+  background: transparent !important;
+  padding: 0;
+  box-shadow: none !important;
+  margin: 0;
+}
+
+.dropdown-input::placeholder {
+  color: #94a3b8;
+}
+
+.custom-dropdown-header.open {
+  border-color: #39a900;
+  box-shadow: 0 0 0 4px rgba(57, 169, 0, 0.15), inset 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.custom-dropdown-header:not(.selected) {
+  color: #94a3b8;
+}
+
+.dropdown-arrow {
+  width: 16px;
+  height: 16px;
+  color: #64748b;
+  transition: transform 0.3s ease;
+}
+
+.dropdown-arrow.open {
+  transform: rotate(180deg);
+  color: #39a900;
+}
+
+.custom-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 8px;
+  z-index: 1000;
+  max-height: 250px;
+  overflow-y: auto;
+  animation: dropdownFadeIn 0.2s ease forwards;
+  transform-origin: top center;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.custom-dropdown-item {
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.custom-dropdown-item:hover {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.custom-dropdown-item.active {
+  background: #f0fdf4;
+  color: #39a900;
+  font-weight: 600;
+}
